@@ -1,0 +1,8 @@
+{
+    "DF_APP_ID":306,
+    "DF_TENANT_ID": 282,
+    "DF_API_URL": "https://ubti-stage-df-api.azurewebsites.net",
+    "DF_AppEnvironmentCODE": "01K9S7DQTPXM2S9NXS5EKZ8DSV",
+    "DF_API_VERSION": "V1",
+    "PUBLIC_MENU_LOCATION": "side"
+}
